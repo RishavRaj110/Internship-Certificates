@@ -1,4 +1,3 @@
-Certificates
 About Me-
 I am Rishav Raj, a B.Tech Computer Science and Engineering student at Lovely Professional University with a minor in Data Science.
 About This Repository-
